@@ -1,8 +1,3 @@
--- =========================================================================
--- PROJETO PRÁTICO SAEP 2026 - ARENAXP
--- Script de criação do banco de dados, tabelas e carga inicial
--- =========================================================================
-
 DROP DATABASE IF EXISTS arenaxp_db;
 CREATE DATABASE arenaxp_db
     CHARACTER SET utf8mb4
@@ -44,10 +39,6 @@ CREATE TABLE movimentacoes (
         ON DELETE RESTRICT ON UPDATE CASCADE
 ) ENGINE=InnoDB;
 
--- Credenciais de teste (senhas armazenadas em SHA-256):
--- admin@arenaxp.com     -> ArenaXP@2026#Admin
--- operador1@arenaxp.com -> Operador@2026
--- operador2@arenaxp.com -> Operador@2026
 INSERT INTO usuarios (id, nome, email, senha, perfil) VALUES
 (1, 'Administrador ArenaXP', 'admin@arenaxp.com', '08333b66ad8f303f04d5628cd81b509d4bef776c5ce9e3e9a4af06defb30a400', 'ADMIN'),
 (2, 'Lucas Almeida (Operador)', 'operador1@arenaxp.com', '309ad0abc2de2493f4506d3dc2f8b6fd7c4ac977c44c352359e5538e25944397', 'OPERADOR'),
